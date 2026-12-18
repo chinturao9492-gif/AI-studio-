@@ -12,7 +12,7 @@
 <div class="foot">API Keys HTMLలో ఉండవు. అవి Apps Script → Script Propertiesలోనే భద్రంగా ఉంచాలి.<br>ఇది ప్రారంభ Frontend prototype; API responses మరియు పెద్ద ఫైళ్ల పరిమితులను నిజమైన వీడియోతో పరీక్షించాలి.</div>
 </main>
 <script>
-const BACKEND_URL="https://script.google.com/macros/s/AKfycbyUF8gXxPpPEffkAc5TGzn9NEohSNHqWcKBKEydgb01ucYM-kaB31OzB1s2UL7Kr9et/exec";
+const BACKEND_URL="https://script.google.com/macros/s/AKfycbyStsB4KYKjWyaiSYu6rTMt652CsTPjf9fOvu0MhdUiGflE55B7cTwETcLbjxH-4PGT/exec";
 const $=id=>document.getElementById(id);let scenes=[],busy=false;
 function status(t,p){$("status").textContent=t;if(p!==undefined)$("bar").style.width=p+"%"}
 function file64(f){return new Promise((ok,no)=>{let r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=no;r.readAsDataURL(f)})}
